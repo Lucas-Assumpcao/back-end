@@ -1,0 +1,12 @@
+:root{
+
+    --batata: rgb(60, 255, 0);
+    --cachorro:red;
+
+}
+
+.senai{
+
+    background-color: var(--batata);
+    color:var(--cachorro);
+}
